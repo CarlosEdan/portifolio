@@ -1,12 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Carlos Edan, desenvolvedor web Jr.</title>
+    <meta name="description" content="Portfólio de Carlos Edan, desenvolvedor web Jr. Projetos em React, JavaScript, HTML e CSS." />
+    <meta property="og:title" content="Carlos Edan, desenvolvedor web Jr." />
+    <meta property="og:description" content="JavaScript, React e testes de software. Salvador, BA." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Abre no modo escuro, ou no tema que a pessoa escolheu antes.
+      // Aplica antes da página aparecer, para não piscar
+      ;(function () {
+        var raiz = document.documentElement, salvo = null
+        try { salvo = localStorage.getItem('tema') } catch (e) {}
+        raiz.dataset.theme = salvo || 'dark'
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
