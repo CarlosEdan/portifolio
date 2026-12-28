@@ -46,7 +46,7 @@ O site também respeita quem prefere menos movimento na tela: com essa opção l
 
 ## Vamos conversar?
 
-Estou em busca de uma oportunidade como desenvolvedor júnior em 2027.
+Estou em busca de uma oportunidade como desenvolvedor Jr. em 2027.
 
 - **E-mail:** [karlozedan@gmail.com](mailto:karlozedan@gmail.com)
 - **LinkedIn:** [linkedin.com/in/carlosedan](https://www.linkedin.com/in/carlosedan)
