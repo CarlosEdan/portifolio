@@ -17,7 +17,7 @@ export const perfil = {
   // Só números, com 55 e DDD. Ao preencher, o botão do WhatsApp aparece.
   whatsapp: '',
   // Coloque o PDF na pasta public e escreva aqui: './curriculo.pdf'
-  curriculo: '',
+  curriculo: './curriculo.pdf',
 }
 
 // Cards do carrossel. Para incluir um projeto, copie um bloco e troque os textos.
