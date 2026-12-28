@@ -1,5 +1,7 @@
 # Portfólio de Carlos Edan
 
+**Veja o site no ar: [portifolio-pi-five-17.vercel.app](https://portifolio-pi-five-17.vercel.app)**
+
 Olá! Eu sou o Carlos Edan, desenvolvedor web jr. de Salvador, na Bahia. Este repositório guarda o código do meu portfólio, o site em que apresento minha trajetória, minhas habilidades e os meios de me contactar.
 
 ![Tela inicial do portfólio no modo escuro, com o símbolo de código em vidro 3D](docs/modo-escuro.jpg)
